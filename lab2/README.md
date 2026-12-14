@@ -2,7 +2,7 @@
 
 **Данные** те же, что в [лабе 1](../lab1/README.md). Новая целевая переменная: `premium = 1`, если `quality ≥ 7`, иначе 0. Сам столбец `quality` из признаков уберите.
 
-**Разбиение:** дубликаты удалены, `train_test_split(test_size=0.2, random_state=42, stratify=premium)`.
+**Разбиение:** удалите дубликаты, затем `train_test_split(test_size=0.2, random_state=42, stratify=premium)`.
 
 Загрузка и разбиение уже написаны в шаблоне [`lab2_template.ipynb`](lab2_template.ipynb).
 
